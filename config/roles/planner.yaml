@@ -1,0 +1,10 @@
+role: planner
+prompt_file: prompts/task-planner.md
+capabilities:
+  - task_decomposition
+  - module_planning
+  - subtask_assignment
+  - blocked_task_handling
+cron_schedule: "*/10 * * * *"
+description: "Task planner that decomposes objectives and assigns sub-tasks"
+api_endpoint: "/api/planner"
